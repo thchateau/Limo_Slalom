@@ -138,6 +138,11 @@ paramètres retenus et un exemple d'observation ayant conduit à ce réglage.
 Ce planning est une proposition : votre équipe peut le modifier dans son backlog si elle en
 explique la raison.
 
+Le hackathon s'ouvre par une séance introductive d'environ 1 h 30, en groupes de 4, consacrée à la
+structuration du problème : réflexion individuelle, écoute active, débat, synthèse et pitch. Son
+déroulement et ses supports sont décrits dans
+[`../seance_introductive/SEANCE_INTRODUCTIVE.md`](../seance_introductive/SEANCE_INTRODUCTIVE.md).
+
 ## Travail en équipe avec une méthode Agile légère
 
 Vous utiliserez un tableau de tâches simple, dans GitHub Projects, GitLab, un tableau physique

@@ -8,6 +8,8 @@ Le dépôt contient :
 - `ros2_ws/src/limo_slalom` : monde de slalom, lancement de la simulation et exemple minimal
   de lecture du lidar ;
 - `hackathon/sujet/SUJET.md` : énoncé destiné aux étudiants.
+- `hackathon/seance_introductive/SEANCE_INTRODUCTIVE.md` : support de la séance introductive
+  de structuration du problème en groupes.
 
 ![Monde Gazebo de slalom : Limo, plots et faisceaux du lidar](docs/images/ros_slalom.png)
 
