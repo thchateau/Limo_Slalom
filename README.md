@@ -1,6 +1,9 @@
+<p align="right"><img src="docs/images/logo_uca.png" alt="Université Clermont Auvergne" width="280"></p>
+
 # Limo Slalom
 
-Environnement ROS2 du hackathon « Slalom autonome du Limo ».
+Environnement ROS2 du hackathon « Slalom autonome du Limo » du Master Automatique-Robotique de
+l'Université Clermont Auvergne, année universitaire 2026-2027.
 
 Le dépôt contient :
 

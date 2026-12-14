@@ -1,13 +1,23 @@
+<p align="right"><img src="../../docs/images/logo_uca.png" alt="Université Clermont Auvergne" width="280"></p>
+
 # SAÉ — Séance introductive : structurer le problème du slalom en équipe
+
+**Master Automatique-Robotique — Université Clermont Auvergne**\
+Année universitaire 2026-2027
+
+Hackathon ROS2 « Slalom autonome du Limo » — dépôt : <https://github.com/thchateau/Limo_Slalom>
 
 ## Fiche d'identité
 
 | Rubrique | Contenu |
 |---|---|
+| Formation | Master Automatique-Robotique, Université Clermont Auvergne |
+| Année universitaire | 2026-2027 |
 | Intitulé | Structurer et planifier la résolution du slalom autonome du Limo |
 | Place dans le hackathon | Ouverture de la séquence « Cadrage, prise en main et backlog » |
 | Durée | 1 h 30 environ |
 | Organisation | Groupes de 4 étudiants, de préférence les futures équipes du hackathon |
+| Dépôt | <https://github.com/thchateau/Limo_Slalom> |
 | Matériel | Sujet `SUJET.md`, une fiche individuelle par étudiant, un canevas de synthèse par groupe (A3 ou fichier partagé), un minuteur, un tableau ou un vidéoprojecteur pour les pitchs |
 | Prérequis | Lecture rapide du sujet ; aucune connaissance préalable du code n'est attendue |
 | Livrable | Canevas de synthèse et pitch de 3 minutes |

@@ -1,4 +1,11 @@
+<p align="right"><img src="../../docs/images/logo_uca.png" alt="Université Clermont Auvergne" width="280"></p>
+
 # Hackathon ROS2 — Slalom autonome du Limo
+
+**Master Automatique-Robotique — Université Clermont Auvergne**\
+Année universitaire 2026-2027
+
+Dépôt du sujet et de l'environnement de simulation : <https://github.com/thchateau/Limo_Slalom>
 
 ## Contexte
 
@@ -7,7 +14,7 @@ mobile Limo. Votre mission est de lui faire franchir, de manière autonome et en
 parcours de slalom constitué de portes. Une porte est formée de deux plots. Le robot doit passer
 entre les deux plots et enchaîner les portes dans l'ordre du parcours.
 
-Le dépôt fournit un monde Gazebo d'entraînement et un exemple d'observation du lidar. La finale
+Le dépôt [`thchateau/Limo_Slalom`](https://github.com/thchateau/Limo_Slalom) fournit un monde Gazebo d'entraînement et un exemple d'observation du lidar. La finale
 se déroule sur un ou plusieurs **nouveaux mondes Gazebo**, non communiqués à l'avance. Ils
 conservent le principe des portes formées de deux plots, mais peuvent modifier le nombre de
 portes, leur position, leur écartement, l'orientation initiale du robot ou l'enchaînement du
